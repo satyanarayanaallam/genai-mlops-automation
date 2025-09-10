@@ -18,39 +18,60 @@ The project uses **CrewAI (multi-agent orchestration)** and **LangChain (tool ex
 
 ---
 
+# 🚀 Agentic MLOps Automation Project
+
+This project demonstrates a **modular, stage-by-stage Machine Learning pipeline** automated using **Agentic AI frameworks**.  
+It follows best practices for **MLOps**, ensuring that each component of the ML lifecycle is **robust, testable, and reusable**.  
+
+The project uses **CrewAI (multi-agent orchestration)** and **LangChain (tool execution)** to automate ML tasks like data ingestion, preprocessing, training, deployment, and monitoring.
+
+---
+
+## 🔹 Features
+
+- ✅ Modular design — each ML stage is a separate module  
+- ✅ Stage-by-stage testing with unit tests  
+- ✅ Config-driven pipeline execution  
+- ✅ Agentic AI for automating workflows  
+- ✅ Supports both batch and real-time inference  
+- ✅ Extensible to cloud platforms (AWS SageMaker, GCP Vertex AI, Azure ML)  
+
+---
+
 ## 🔹 Project Structure
 
-genai-mlops-automation/
-│── data/
-│ ├── raw/ # raw datasets
-│ ├── processed/ # cleaned & transformed data
-│ └── features/ # feature-engineered datasets
+```plaintext
+mlops-agentic-project/
+├── data/
+│   ├── raw/                 # Raw datasets
+│   ├── processed/           # Cleaned & transformed data
+│   └── features/            # Feature-engineered datasets
 │
-│── notebooks/ # Jupyter/Colab notebooks for EDA & experiments
+├── notebooks/               # Jupyter/Colab notebooks for EDA & experiments
 │
-│── src/
-│ ├── data_ingestion/ # data loading & validation
-│ │ └── ingest.py
-│ ├── preprocessing/ # missing values, scaling, encoding
-│ │ └── preprocess.py
-│ ├── feature_engineering/ # feature extraction & transformation
-│ │ └── features.py
-│ ├── model_training/ # training & hyperparameter tuning
-│ │ └── train.py
-│ ├── evaluation/ # metrics & evaluation logic
-│ │ └── evaluate.py
-│ ├── deployment/ # serving the model via API
-│ │ └── serve.py
-│ ├── monitoring/ # model monitoring & drift detection
-│ │ └── monitor.py
-│ └── pipelines/ # orchestration scripts
-│ └── pipeline.py
+├── src/
+│   ├── data_ingestion/      # Data loading & validation
+│   │   └── ingest.py
+│   ├── preprocessing/       # Missing values, scaling, encoding
+│   │   └── preprocess.py
+│   ├── feature_engineering/ # Feature extraction & transformation
+│   │   └── features.py
+│   ├── model_training/      # Training & hyperparameter tuning
+│   │   └── train.py
+│   ├── evaluation/          # Metrics & evaluation logic
+│   │   └── evaluate.py
+│   ├── deployment/          # Serving the model via API
+│   │   └── serve.py
+│   ├── monitoring/          # Model monitoring & drift detection
+│   │   └── monitor.py
+│   └── pipelines/           # Orchestration scripts
+│       └── pipeline.py
 │
-│── tests/ # unit tests for each stage
-│── configs/ # YAML/JSON configs (paths, params, model configs)
-│── requirements.txt # Python dependencies
-│── run.py # main entry point to run full pipeline
-│── README.md # project documentation
+├── tests/                   # Unit tests for each stage
+├── configs/                 # YAML/JSON configs (paths, params, model configs)
+├── requirements.txt         # Python dependencies
+├── run.py                   # Main entry point to run full pipeline
+└── README.md                # Project documentation
 
 ---
 
