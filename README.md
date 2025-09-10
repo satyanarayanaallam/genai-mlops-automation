@@ -20,7 +20,7 @@ The project uses **CrewAI (multi-agent orchestration)** and **LangChain (tool ex
 
 ## 🔹 Project Structure
 
-mlops-agentic-project/
+genai-mlops-automation/
 │── data/
 │ ├── raw/ # raw datasets
 │ ├── processed/ # cleaned & transformed data
@@ -51,7 +51,6 @@ mlops-agentic-project/
 │── requirements.txt # Python dependencies
 │── run.py # main entry point to run full pipeline
 │── README.md # project documentation
-
 
 ---
 
